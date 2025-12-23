@@ -1,6 +1,6 @@
 Welcome to the SentinelSim wiki!
 
-SentinelSim merges thoughtful design with useful features to establish a secure and nurturing space for its users.
+SentinelSim merges thoughtful design with useful features to establish a secure and nurturing space for its users.                         
 Live Demo (Early Prototype): https://uhvbrzece3qj6.ok.kimi.link
 
 # **Introduction**
