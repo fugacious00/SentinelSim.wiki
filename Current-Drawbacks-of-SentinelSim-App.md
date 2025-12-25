@@ -32,3 +32,20 @@
 * 	No real emergency system integration: Completely isolated from actual emergency services
 * 	Limited data export: Cannot export training results or certificates
 * 	No multi-user collaboration: Individual training only, no team scenarios
+
+# **ARCHITECTURE TARGET**
+**SentinelSim (post-Streamlit)**
+* Front-end: Next.js 14 + TypeScript + Tailwind + Leaflet GL JS (live map)
+* Back-end: FastAPI – REST + WebSocket /ws/drill/{id} for push alerts & PA announcements
+* DB: Postgres (users, scenarios, audit log) + Redis (live drill state, presence)
+* AI: OpenAI GPT-4 with scenario-specific system cards; token-budget per drill
+* Auth: JWT cookie, RBAC roles (student, teacher, auditor), FERPA-compliant data-residency selector (US-East / EU-West)
+* Storage: S3 for floor-plans & PDF reports; signed-URL upload, server-side encryption
+* Integrations: Clever / ClassLink roster sync, SCORM 1.2 & xAPI export, PDF certificate generator
+* DevOps: Docker builds (amd64 + arm64), GitHub Actions → Azure Container Apps (autoscale 0-10), load-test with Locust (p95 < 800 ms), Sentry + Azure Monitor for observability
+
+
+## **MIT License**
+Copyright (c) 2025 SentinelSim Contributors  
+### **DISCLAIMER**
+SentinelSim is an educational simulation tool for safety-training purposes only. It does NOT connect to real emergency services and must never be used for live emergency response. Always dial your local emergency number (e.g., 911, 112) in an actual crisis. By using this software you agree that the authors and contributors are not liable for any damages, losses, or legal consequences that may result from its use.
