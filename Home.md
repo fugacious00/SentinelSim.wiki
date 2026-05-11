@@ -1,4 +1,4 @@
-# 📗 PROJECT DOCUMENTATION: SentinelSim
+# PROJECT: SentinelSim
 ## *Global AI-Based Safety & Crisis Alert System*
 
 ---
