@@ -180,6 +180,5 @@ SentinelSim is not a panic button. It is not surveillance. It is a globally acce
 
 ---
 
----
 ### MIT License
  Copyright (c) 2025 SentinelSim Contributors 
