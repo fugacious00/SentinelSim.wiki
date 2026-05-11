@@ -47,5 +47,6 @@
 
 ## **MIT License**
 Copyright (c) 2025 SentinelSim Contributors  
+
 ### **DISCLAIMER**
 SentinelSim is an educational simulation tool for safety-training purposes only. It does NOT connect to real emergency services and must never be used for live emergency response. Always dial your local emergency number (e.g., 911, 112) in an actual crisis. By using this software you agree that the authors and contributors are not liable for any damages, losses, or legal consequences that may result from its use.
