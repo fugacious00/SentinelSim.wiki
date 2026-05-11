@@ -66,4 +66,6 @@ SentinelSim operates as an independent project. Feedback, suggestions, and discu
 
 **Note:** SentinelSim is still in early development. All information here reflects the current status of the application and may change as development continues.
 
+### MIT License
+ Copyright (c) 2025 SentinelSim Contributors 
 
