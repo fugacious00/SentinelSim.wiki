@@ -1,7 +1,5 @@
 Welcome to the SentinelSim wiki!
 
-SentinelSim merges thoughtful design with useful features to establish a secure and nurturing space for its users.                         
-Live Demo (Early Prototype): https://uhvbrzece3qj6.ok.kimi.link
 
 # **Introduction**
 SentinelSim is a simulation application for safety alerts that is currently in its early development stages. The goal of this project is to create a controlled environment where safety alert generation and response processes can be simulated, tested, and analyzed. Unlike a real-world alert system, SentinelSim emphasizes simulation and experimentation, enabling developers and researchers to investigate system behavior without any real-life risks.
